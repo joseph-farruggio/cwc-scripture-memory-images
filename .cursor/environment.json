@@ -1,0 +1,4 @@
+{
+  "name": "cwc-scripture-memory-images",
+  "install": "[ ! -d '/agent/repos/cwc-scripture-memory-images' ] || cd '/agent/repos/cwc-scripture-memory-images' || exit $?\ntest -f README.md"
+}
