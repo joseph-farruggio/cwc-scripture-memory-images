@@ -1,0 +1,7 @@
+*
+!private/
+!public/
+!scripture/
+scripture/*
+!scripture/.gitkeep
+!.gitignore
