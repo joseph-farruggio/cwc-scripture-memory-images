@@ -4,4 +4,8 @@
 !scripture/
 scripture/*
 !scripture/.gitkeep
+!scripture/*.jpg
+!scripture/*.jpeg
+!scripture/*.png
+!scripture/*.webp
 !.gitignore
